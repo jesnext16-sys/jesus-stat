@@ -1,1 +1,2 @@
-console.log("STORE APP")
+a = prompt ("ingrese su nombre")
+console.log(a)
