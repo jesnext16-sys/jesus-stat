@@ -1,2 +1,2 @@
-a = prompt ("ingrese su nombre")
+a = prompt ("ingrese su nombre:")
 console.log(a)
